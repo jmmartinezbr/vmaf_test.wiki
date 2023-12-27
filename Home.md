@@ -7,7 +7,7 @@ This Python's script automate the analysis and decitions to analyse videos quali
 ## Set up and run
 1 - Install FFmpeg: https://ffmpeg.org/
 
-2 - [Opctional] Copy the json files (vmaf models) to que Bin folder at FFmpeg path.
+2 - [Optional] Copy the json files (vmaf models) to que Bin folder at FFmpeg path.
 
 3 - Input the list of videos transcoded and original at the script at '_lista_de_videos_' .
 Those videos must be at the same directory of the script.
